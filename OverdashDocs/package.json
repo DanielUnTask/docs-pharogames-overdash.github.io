@@ -1,0 +1,11 @@
+{
+  "name": "overdash-docs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Documentation website generated from the ShooterGame source",
+  "type": "module",
+  "scripts": {
+    "site": "node scripts/buildSite.mjs",
+    "site:serve": "node scripts/serveSite.mjs"
+  }
+}
